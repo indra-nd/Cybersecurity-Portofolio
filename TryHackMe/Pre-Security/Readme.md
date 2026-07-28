@@ -27,7 +27,7 @@ Pre Security is a beginner-friendly learning path on TryHackMe designed to build
 
 ## Certificate
 
-📄 [View Certificate](certificate.png)
+![View Certificate](certificate.png)
 
 ## Reflection
 

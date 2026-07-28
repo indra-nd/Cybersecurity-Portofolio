@@ -31,7 +31,7 @@ Advent of Cyber 2025 is TryHackMe's annual seasonal event featuring **24 hands-o
 
 ## Certificate
 
-📄 [View Certificate](certificate.png)
+![View Certificate](certificate.png)
 
 ## Reflection
 
