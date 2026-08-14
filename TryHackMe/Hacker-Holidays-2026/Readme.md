@@ -11,14 +11,27 @@ Holiday Hacker is a 14-day cybersecurity challenge on TryHackMe that covers vari
 | Day 1 | ✅ |
 | Day 2 | ✅ |
 | Day 3 | ✅ |
-| ... | ... |
-| Day 14 | ⏳ |
+| Day 4 | ✅ |
+| Day 5 | ✅ |
+| Day 6 | ✅ |
+| Day 7 | ✅ |
+| Day 8 | ✅ |
+| Day 9 | ✅ |
+| Day 10 | ✅ |
+| Day 11 | ✅ |
+| Day 12 | ✅ |
+| Day 13 | ✅ |
+| Day 14 | ✅ |
 
 ## Topics Covered
 
 - OSINT
 - Social Engineering
-- Web Security# 🎄 TryHackMe — Hacker Holidays 2026
+- Web Security
+- Cloud Security
+- AI Security
+- Network Security
+- Digital Forensics
 
 Hands-on cybersecurity challenges completed during the **TryHackMe Hacker Holidays 2026** seasonal event.
 
@@ -92,7 +105,15 @@ Build practical cybersecurity skills through hands-on challenges covering:
 - OSINT
 - Network Security
 
-**Status:** 🎄 Hacker Holidays 2026 — Completed
-- Digital Forensics
-- Linux
-- Networking
+## Skills Gained
+
+- Security Analysis
+- Threat Identification
+- Vulnerability Analysis
+- Digital Investigation
+- Problem Solving
+- Practical Cybersecurity Skills
+
+## Certificate
+
+![View Certificate](THM-SEX3WDDLRH.png)
