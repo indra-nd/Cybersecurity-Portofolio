@@ -6,14 +6,16 @@ This repository documents my hands-on cybersecurity learning journey through lab
 
 ## About Me
 
-I am an Information Systems student with a strong interest in cybersecurity. I enjoy learning through hands-on labs, documenting my findings, and continuously improving my technical skills.
+I have a strong interest in cybersecurity and enjoy learning through hands-on labs, solving challenges, and improving my technical skills. 
+
+I’m interested in areas such as Web Security, Network Security, Digital Forensics, OSINT, Cloud Security, and AI Security, while continuously expanding my knowledge through practical experience.
 
 ## Current Learning
 
 - ✅ TryHackMe – Pre Security
 - ✅ TryHackMe – Advent of Cyber 2025
 - ✅ OWASP Juice Shop
-- 🚧 TryHackMe – Holiday Hacker (14 Days)
+- ✅ TryHackMe – Holiday Hacker (14 Days)
 
 ## Skills
 
