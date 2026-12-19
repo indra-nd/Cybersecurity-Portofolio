@@ -14,7 +14,7 @@ I'm interested in areas such as Web Security, Network Security, Digital Forensic
 
 - ✅ [TryHackMe – Pre Security](TryHackMe/Pre-Security/)
 - ✅ [TryHackMe – Advent of Cyber 2025](TryHackMe/Advent-of-Cyber-2025/)
-- ✅ [OWASP Juice Shop](Homelab/)
+- ✅ [OWASP Juice Shop](Homelab/OWASP-Juice-Shop)
 - ✅ [TryHackMe – Holiday Hacker (14 Days)](TryHackMe/Holiday-Hacker/)
 - 🔄 [TryHackMe – Advent of Cyber 2026](TryHackMe/Advent-of-Cyber-2026/) (in progress, daily write-ups)
 - ✅ [GRC – security policy project](GRC/grc-policy-project/) for a fictional small business (Kopi Senja)
