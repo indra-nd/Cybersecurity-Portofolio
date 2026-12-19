@@ -1,0 +1,80 @@
+---
+---
+
+@import "minima";
+
+body {
+  background-color: #0a1128;
+  color: #d6deeb;
+}
+
+a, a:visited {
+  color: #4da3ff;
+}
+
+a:hover {
+  color: #ff2e9a;
+  text-decoration: none;
+}
+
+.site-header {
+  background-color: #0a1a5c;
+  border-top: 3px solid #0074d9;
+  border-bottom: 1px solid #1d3a8f;
+}
+
+.site-title, .site-title:visited {
+  color: #ffffff;
+}
+
+.site-nav .page-link {
+  color: #d6deeb;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+}
+
+table {
+  color: #d6deeb;
+  border-color: #1d3a8f;
+}
+
+table th {
+  background-color: #0a1a5c;
+  border-color: #1d3a8f;
+  color: #ffffff;
+}
+
+table td {
+  border-color: #1d3a8f;
+}
+
+table tr:nth-child(even) {
+  background-color: #0e1a3d;
+}
+
+code {
+  background-color: #12225c;
+  color: #9fd0ff;
+  border-color: #1d3a8f;
+}
+
+pre, .highlight {
+  background-color: #060d24;
+  border-color: #1d3a8f;
+}
+
+blockquote {
+  color: #a9bcd8;
+  border-left-color: #0074d9;
+}
+
+hr {
+  border-color: #1d3a8f;
+}
+
+.site-footer {
+  border-top-color: #1d3a8f;
+  color: #a9bcd8;
+}
