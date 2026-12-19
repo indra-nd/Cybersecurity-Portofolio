@@ -6,9 +6,9 @@ This repository documents my hands-on cybersecurity learning journey through lab
 
 ## About Me
 
-I have a strong interest in cybersecurity and enjoy learning through hands-on labs, solving challenges, and improving my technical skills. 
+I have a strong interest in cybersecurity and enjoy learning through hands-on labs, solving challenges, and improving my technical skills.
 
-I’m interested in areas such as Web Security, Network Security, Digital Forensics, OSINT, Cloud Security, and AI Security, while continuously expanding my knowledge through practical experience.
+I'm interested in areas such as Web Security, Network Security, Digital Forensics, OSINT, Cloud Security, and AI Security, while continuously expanding my knowledge through practical experience.
 
 ## Current Learning
 
@@ -16,6 +16,8 @@ I’m interested in areas such as Web Security, Network Security, Digital Forens
 - ✅ TryHackMe – Advent of Cyber 2025
 - ✅ OWASP Juice Shop
 - ✅ TryHackMe – Holiday Hacker (14 Days)
+- 🔄 TryHackMe – Advent of Cyber 2026 (in progress, daily write-ups)
+- ✅ GRC – security policy project for a fictional small business (Kopi Senja)
 
 ## Skills
 
