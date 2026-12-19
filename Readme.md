@@ -12,11 +12,11 @@ I'm interested in areas such as Web Security, Network Security, Digital Forensic
 
 ## Current Learning
 
-- ✅ [TryHackMe – Pre Security](TryHackMe/Pre-Security/) ([live site](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Pre-Security/))
-- ✅ [TryHackMe – Advent of Cyber 2025](TryHackMe/Advent-of-Cyber-2025/) ([live site](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Advent-of-Cyber-2025/))
+- ✅ [TryHackMe – Pre Security](TryHackMe/Pre-Security/)
+- ✅ [TryHackMe – Advent of Cyber 2025](TryHackMe/Advent-of-Cyber-2025/)
 - ✅ [OWASP Juice Shop](Homelab/)
-- ✅ [TryHackMe – Holiday Hacker (14 Days)](TryHackMe/Holiday-Hacker/) ([live site](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Holiday-Hacker/))
-- 🔄 [TryHackMe – Advent of Cyber 2026](TryHackMe/Advent-of-Cyber-2026/) (in progress, daily write-ups) ([live site](https://indra-nd.github.io/Cybersecurity-Portofolio/TryHackMe/Advent-of-Cyber-2026/))
+- ✅ [TryHackMe – Holiday Hacker (14 Days)](TryHackMe/Holiday-Hacker/)
+- 🔄 [TryHackMe – Advent of Cyber 2026](TryHackMe/Advent-of-Cyber-2026/) (in progress, daily write-ups)
 - ✅ [GRC – security policy project](GRC/grc-policy-project/) for a fictional small business (Kopi Senja)
 
 ## Skills
